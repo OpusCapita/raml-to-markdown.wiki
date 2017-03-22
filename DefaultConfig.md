@@ -6,7 +6,7 @@
        paths : [ ],
        recursive : false,
        fileFilter : new RegExp('\.raml$'),
-       templateFile : 'templates/index.njk',
+       templateFile : './templates/index.njk',
        contentFilter : null
    },
    output : {

@@ -31,7 +31,7 @@ Defines a default configuration with all possible configuration options.
 | input | <code>object</code> | Input configuration. |
 | input.paths | <code>array</code> | A list of source paths to look for RAML files. This may contain files and directories. |
 | input.recursive | <code>boolean</code> | Whenever to walk recursively through proviced directory paths. |
-| input.fileFilter | <code>RegExp</code> | Regular Expression for more advanced filtering of files and directories to include. |
+| input.fileFilter | <code>RegExp</code> | Regular Expression or function for more advanced filtering of files and directories to include. |
 | input.templateFile | <code>string</code> | Nunjucks template file used to create templated output. |
 | input.contentFilter | <code>string</code> | Provides a pre-render content filter. |
 | output | <code>object</code> | Output configuration. |
@@ -91,4 +91,3 @@ Parses RAML service definitions returns a promise containing an object with all 
 | Param | Type | Description |
 | --- | --- | --- |
 | config | <code>object</code> | Configuration based on the options provided by [DefaultConfig](#defaultconfig) |
-
